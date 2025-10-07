@@ -1,0 +1,5 @@
+{
+  "name": "Spark Bot.ai",
+  "description": "Spark Bot.ai: A feature-rich chat application powered by the Gemini API. It supports file attachments, Google Search grounding for up-to-date answers, and includes a formatted code display with a copy-to-clipboard feature.",
+  "requestFramePermissions": []
+}
